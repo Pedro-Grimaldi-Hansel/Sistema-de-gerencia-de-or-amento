@@ -66,14 +66,14 @@ header {
 }
 
 .logo-text {
-    font-size: 15px;
+    font-size: 20px;
     font-weight: 600;
     letter-spacing: 0.02em;
 }
 
 .logo-sub {
     font-size: 11px;
-    color: var(--text-muted);
+    color: var(--text);
     font-family: var(--mono);
     margin-top: 1px;
 }
@@ -342,7 +342,7 @@ main { padding: 32px 0 60px; }
 .btn-fechar {
     background: none;
     border: 1px solid var(--border);
-    color: var(--text-muted);
+    color: var(--text);
     width: 32px; height: 32px;
     border-radius: 6px;
     cursor: pointer;
@@ -362,7 +362,7 @@ main { padding: 32px 0 60px; }
     font-size: 10px;
     text-transform: uppercase;
     letter-spacing: 0.08em;
-    color: var(--text-muted);
+    color: var(--text);
     text-align: left;
     padding: 8px 10px;
     border-bottom: 1px solid var(--border);
@@ -449,7 +449,7 @@ main { padding: 32px 0 60px; }
 
 .nav-link {
     text-decoration: none;
-    color: var(--text-muted);
+    color: var(--text);
     font-size: 13px;
     font-family: var(--mono);
     padding: 7px 14px;
@@ -496,7 +496,7 @@ main { padding: 32px 0 60px; }
     font-family: var(--mono);
     text-transform: uppercase;
     letter-spacing: 0.08em;
-    color: var(--text-muted);
+    color: var(--text);
 }
 
 .campo-input {
@@ -582,4 +582,36 @@ main { padding: 32px 0 60px; }
 @media (max-width: 640px) {
     .form-grid { grid-template-columns: 1fr; }
     .form-card { padding: 20px; }
+}
+
+/* =============================================
+   USUÁRIO E LOGOUT NO HEADER
+   ============================================= */
+ 
+.nav-usuario {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+ 
+.nav-nome {
+    font-size: 12px;
+    font-family: var(--mono);
+    color: var(--text);
+}
+ 
+.nav-sair {
+    font-size: 12px;
+    font-family: var(--mono);
+    color: var(--danger);
+    text-decoration: none;
+    border: 1px solid rgba(248,113,113,0.3);
+    padding: 5px 12px;
+    border-radius: 6px;
+    transition: all 0.15s;
+}
+ 
+.nav-sair:hover {
+    background: rgba(248,113,113,0.1);
+    border-color: var(--danger);
 }

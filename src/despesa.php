@@ -1,3 +1,8 @@
+<?php
+require_once 'auth.php';
+$paginaAtual = 'cadastro';
+?>
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -9,7 +14,9 @@
 </head>
 <body>
 
-<?php $paginaAtual = 'cadastro'; include 'nav.php'; ?>
+<?php
+include 'nav.php';
+?>
 
 <main>
     <div class="container">
@@ -95,7 +102,7 @@
 
 <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-<script src="assets/cadastro.js"></script>
+<script src="assets/despesa.js"></script>
 
 </body>
 </html>

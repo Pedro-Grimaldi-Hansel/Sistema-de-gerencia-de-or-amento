@@ -3,7 +3,7 @@
 // CONFIGURAÇÃO DE CONEXÃO — PostgreSQL (Docker)
 // ============================================
 
-define('DB_HOST', 'postgres');
+define('DB_HOST', 'postgres');   // nome do container do PostgreSQL no docker-compose.yml
 define('DB_PORT', '5432');
 define('DB_USER', 'app_user');   // igual ao docker-compose.yml
 define('DB_PASS', 'secret');     // igual ao docker-compose.yml

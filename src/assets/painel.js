@@ -1,6 +1,6 @@
 // =============================================
 // SISTEMA DE CONTROLE DE ORÇAMENTO PÚBLICO
-// assets/js/main.js — jQuery + AJAX
+// jQuery + AJAX
 // =============================================
 // Este arquivo é responsável por TODA a
 // interatividade do painel. Ele:

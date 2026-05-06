@@ -1,3 +1,9 @@
+<?php
+require_once 'auth.php';
+$paginaAtual = 'painel';
+?>
+
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -75,7 +81,7 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 
 <!-- Lógica do painel (nosso arquivo jQuery) -->
-<script src="assets/main.js"></script>
+<script src="assets/painel.js"></script>
 
 </body>
 </html>

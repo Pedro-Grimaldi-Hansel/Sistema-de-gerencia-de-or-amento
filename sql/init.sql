@@ -67,3 +67,24 @@ INSERT INTO despesas (setor_id, descricao, categoria, valor, data_despesa) VALUE
 (4, 'Serviços de TI e suporte',           'Serviços',       18000.00, '2024-04-19'),
 (5, 'Salários da equipe de finanças',      'Pessoal',       90000.00, '2024-04-05'),
 (5, 'Sistema de gestão financeira',        'Serviços',       35000.00, '2024-04-14');
+
+-- ============================================
+-- TABELA DE USUÁRIOS (para sistema de login)
+-- ============================================
+CREATE TABLE IF NOT EXISTS usuarios (
+    id         SERIAL PRIMARY KEY,
+    nome       VARCHAR(100)  NOT NULL,
+    email      VARCHAR(150)  NOT NULL UNIQUE,
+    senha_hash VARCHAR(255)  NOT NULL,
+    ativo      BOOLEAN       DEFAULT TRUE,
+    criado_em  TIMESTAMP     DEFAULT NOW()
+);
+
+-- Usuário padrão: admin@admin.com / admin123
+-- A senha é gerada com password_hash() do PHP (bcrypt)
+INSERT INTO usuarios (nome, email, senha_hash) VALUES
+(
+    'Administrador',
+    'admin@admin.com',
+    'adm123'
+);
